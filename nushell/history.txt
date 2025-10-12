@@ -1427,3 +1427,574 @@ clear
 cd .config/
 clear
 git init
+git add .
+git commit -m "Dotfiles"<\n>
+git branch -M main
+git remote add origin git@github.com:dfall00179/Sway-Dotfiles.git
+git push -u origin main
+clear
+cd 
+clear
+mkdir PROJECTS
+clear
+cd PROJECTS/
+git clone git@github.com:dfall00179/TUI-TODO---PROJECT-1.git
+ls
+cd TUI-TODO---PROJECT-1/
+ls
+clear
+cd
+clear
+sudo pacman -S python-pip
+pip --version
+clear
+cd PROJECTS/TUI-TODO---PROJECT-1/
+python -m venv myenv
+source myenv/bin/activate.nu
+clear
+source myenv/bin/activate
+clear
+bash
+cd
+nvim .bashrc
+bash
+nvim .bashrc
+cd PROJECTS/TUI-TODO---PROJECT-1/
+bash
+cd PROJECTS/TUI-TODO---PROJECT-1/
+clear
+cd PROJECTS/TUI-TODO---PROJECT-1/
+bash
+nvim .bashrc
+cd
+nvim .bashrc
+cd PROJECTS/TUI-TODO---PROJECT-1/
+python main.py
+exit
+python main.py
+clear
+bash
+exit
+python main.py
+exit
+bash
+exit
+battery
+shutdown now
+battery
+nmtui
+htop
+clear
+cd Downloads/
+ls
+rm `The Begining.png`
+mv `The Begining.png` ~/PROJECTS/TUI-TODO---PROJECT-1/
+clear
+nvum PROJECTS/TUI-TODO---PROJECT-1/ .
+nvim PROJECTS/TUI-TODO---PROJECT-1/ .
+clear
+cd PROJECTS/TUI-TODO---PROJECT-1/
+git add .
+git commit -m "LOGO"<\n>
+ls
+touch .project
+git add .
+git commit -m "added .project navigation"<\n>
+git push
+shutdown 
+shutdown now
+nmtui
+battery
+stats
+ls
+cd ..
+ls
+python
+clear
+shutdown now
+nmtui 
+battery
+clear
+cd PROJECTS/TUI-TODO---PROJECT-1/
+clear
+python main.py
+clear
+exit
+python -m rich
+exit
+python main.py
+exit
+bash
+exit
+python main.py
+eixt
+exit
+bash
+ls
+python main.py
+exit
+nvim main.py
+clear
+python main.py
+exit
+p0
+python main.py
+clear
+exit
+python main.py
+exit
+python main.py
+exit
+python main.py
+exit
+python main.py
+exit
+python main.py
+exit
+python -m rich.tree
+clear
+python -m rich.tree
+exit
+python -m rich.tree
+clear
+python main.py
+exit
+python main.py
+clear
+t
+exit
+python main.py
+exit
+exit
+exit
+exit
+python
+clear
+python
+exit
+python main.py
+clear
+python main.py
+clear
+python main.py
+exit
+python main.py
+exit
+python main.py
+exit
+python main.py
+exit
+python main.py
+exit
+python main.py
+lf
+exit
+python main.py
+ls
+rm -rf .TODO/todo.json
+nvim app.log
+clear
+python main.py
+nvim app.log
+clear
+exit
+bash
+clear
+git add .
+ls
+ls -a
+clear
+git add .
+git commit -m "Log System & File System SetUp"
+git push
+clear
+stats
+clear
+activate
+clear
+python main.py
+clear
+python main.py
+nvim app.log
+python main.py
+nvim app.log
+python main.py
+nvim app.log
+python main.py
+nvim app.log
+exit
+python main.py
+exit
+python main.py
+t
+iexit
+exit
+exit
+python main.py
+exit
+python main.py
+nvim app.log
+exit
+pip install keyboard
+exit
+python main.py
+clear
+python main.py
+exit
+bash
+git add .
+git commit -m "Removed some modules and libs"
+git push
+clear
+shutdown now
+nmtui 
+shutdown now
+nmtui 
+ls
+cd PROJECTS/TUI-TODO---PROJECT-1/
+bash
+clear
+cd ..
+clear
+battery
+stats
+clear
+git clone git@github.com:dfall00179/PYTHON---LEARN.git
+clear
+ls
+cd PYTHON---LEARN/
+clear
+pip install numpy
+cd .config
+cd nushell/
+ls
+nvim history.txt
+clear
+cd
+python -m venv myenv
+nvim .bashrc
+bash
+cd ..
+ls
+clear
+cd asija_anand/
+clear cd PROJECTS/
+cd PROJECTS/
+ls
+clear
+nmtui
+shutdown now
+nmtui
+battery
+shutdown now
+battery
+clear
+stats
+clear
+nmtui
+celar
+clear
+cd PROJECTS/TUI-TODO---PROJECT-1/
+LF
+CLEAR
+exit
+python learn.py
+nvim ~/.TODO/todo.json
+exit
+python learn.py
+exit
+python learn.py
+lf
+clear
+exit
+python learn.py
+exit
+nvim ~/.TODO/todo.json
+bash
+shutdown now
+battery
+shutdown now
+ls
+./a.out
+clear
+exit
+nvim tryn.cpp
+nvim .
+./a.out
+clear
+nmtui
+nvim try2.c
+ls
+./a.out
+exit
+ls
+./a.out
+exit
+./a.out
+exit
+nvim try3.c
+clear
+nvim try2.c
+nvim try3.c
+nvim try1.c
+shutdown now
+battery
+reboot
+la
+ls
+clear
+nivm  try3.c
+ls
+nvim try1.c
+nvim try2.c
+nvim try3.c
+clear
+cd PROJECTS/TUI-TODO---PROJECT-1/
+bash
+clear
+ls
+exi
+fastfetch
+neofetch
+sudo pacman -S fastfetch
+clear
+fastferch
+fastfetch
+nmtui
+sudo pacman -S axel
+clear
+axel --help
+clear
+axel -n 10 https://channels.nixos.org/nixos-25.05/latest-nixos-graphical-x86_64-linux.iso
+clear
+cd PROJECTS/TUI-TODO---PROJECT-1/
+nvim main.py
+git add .
+git commit -m "better"
+git push
+clear
+ls -l /dev/disk/by-id/usb-*
+clear
+ls -l /dev/disk/by-id/usb-*
+lf
+ls
+sudo dd bs=4M if=latest-nixos-graphical-x86_64-linux.iso of=/dev/disk/by-id/usb-SanDisk_Cruzer_Blade_4C530001210606114501-0:0 conv=fsync oflag=direct status=progress
+clear
+nvim PROJECTS/TUI-TODO---PROJECT-1/main.py
+shutdown now
+battery
+clear
+nmtui
+curl -f https://zed.dev/install.sh | sh
+clear
+nvim PROJECTS/TUI-TODO---PROJECT-1/main.py
+nvim .config/ .
+clear
+git clone https://github.com/NvChad/starter ~/.config/nvim && nvim
+git clone https://github.com/NvChad/starter ~/.config/nvim; nvim
+nvim
+clear
+nvim .config/nvim/ .
+nvim
+nvim PROJECTS/TUI-TODO---PROJECT-1/main.py
+nmtui
+nvim PROJECTS/TUI-TODO---PROJECT-1/main.py
+cd .config/nvim
+ls
+nvim init.lua
+cd lua
+ls
+nvim autocmds.lua
+ls -a
+clear
+cd ..
+ls -a
+cd lua
+clear
+ls -a
+nvim autocmds.lua
+nvim chadrc.lua
+nvim configs/
+nvim mappings.lua
+nvim options.lua
+cd configs/
+ls
+nvim conform.lua
+nvim lazy.lua
+nvim lspconfig.lua
+cd ..
+cd plugins/
+ls
+nvim init.lua
+clear
+nvim PROJECTS/TUI-TODO---PROJECT-1/main.py
+cd PROJECTS/TUI-TODO---PROJECT-1/
+nvim main.py
+nmtui
+clear
+exit
+\
+clear
+sudo pacman -S nodejs npm
+exit
+nvim main.py
+sudo pacman -S nodejs npm
+sudo pacman -Syy
+sudo pacman -S nodejs npm
+clear
+npm -v
+clear
+nvim main.py
+clear
+cd
+cd .config/nvim
+nvim
+cd PROJECTS/TUI-TODO---PROJECT-1/
+nvim main.py
+bash
+cd
+clear
+cd .config/nvim
+nvim
+ls -a
+nvim
+cd
+clear
+rm -rf ~/.config/nvim<\n>rm -rf ~/.local/state/nvim<\n>rm -rf ~/.local/share/nvim<\n>
+clear
+nvim
+celar
+clear
+git clone https://github.com/NvChad/NvChad
+celar
+clear
+ls
+cd NvChad/
+clear
+ls
+cd lua
+ls
+ls -a
+cd nvchad
+clear
+ls
+cd configs/
+ls
+nvim telescope.lua
+cd ..
+ls
+cd plugins/
+ls
+nvim init.lua
+clear
+cd
+clear
+cd NvChad/
+ls
+cd lua
+ls
+cd nvchad
+ls
+nmtui
+clear
+nvim
+nmtui
+shutdown now
+battery
+nmtui
+fastfetch
+AMD Radeon 610M [Integrated]
+vulkaninfo
+clear
+lspci -k | grep -A 3 -E "(VGA|3D)"
+sudo lspci -k | grep -A 3 -E "(VGA|3D)"
+vainfo
+sudo pacman -S libva-utils
+clear
+vainfo
+vdpauinfo
+sudo pacman -S vdpauinfo
+vdpauinfo
+clear
+sudo pacman -S --needed mesa-utils
+glxinfo | grep -i "opengl"
+exit
+nmtui
+axel -n 12 https://iso.pop-os.org/22.04/amd64/intel/58/pop-os_22.04_amd64_intel_58.iso
+clear
+nvim init.lua
+cd .config/nvim.bk/ .
+cd .config/nvim.bk/
+rm -rf ~/.config/nvim<\n>rm -rf ~/.local/state/nvim<\n>rm -rf ~/.local/share/nvim
+clear
+git clone https://github.com/NvChad/starter ~/.config/nvim && nvim
+git clone https://github.com/NvChad/starter ~/.config/nvim; nvim
+clear
+cd .config/nvim/
+nvim .
+nvim
+mvim
+nvim
+clear
+cd
+clear
+nvim init.lua
+nmtui
+axel -n 10 https://iso.pop-os.org/22.04/amd64/intel/58/pop-os_22.04_amd64_intel_58.iso
+clear
+fastfetch
+clear
+top
+clear
+btop
+htop
+clear
+cd .config/kitty
+nvim
+btop
+htop
+qclear
+ls
+clear
+bash
+clear
+sudo pacman -S foot alacritty ghostty
+clear
+htop
+killall waybar
+clear
+htop
+waybar
+waybar &
+& waybar
+clear
+waybar &
+waybar & disown
+waybar;  disown
+clear
+htop
+clear
+sudo pacman -S radeontop
+sudo radeontop
+clear
+nmtui
+cat /sys/class/power_supply/BAT0/energy_full    # mWh (if present)<\n>cat /sys/class/power_supply/BAT0/energy_now     # mWh (if present)<\n>cat /sys/class/power_supply/BAT0/power_now      #
+cat /sys/class/power_supply/BAT0/charge_full    # µAh or mAh<\n>cat /sys/class/power_supply/BAT0/charge_now<\n>cat /sys/class/power_supply/BAT0/current_now    # µA or mA<\n>cat /sys/class/power_supply/BAT0/voltage_now    # µV<\n>
+acpi -i<\n>
+clear
+cat /sys/class/power_supply/BAT0/energy_full    # mWh (if present)<\n>cat /sys/class/power_supply/BAT0/energy_now     # mWh (if present)<\n>cat /sys/class/power_supply/BAT0/power_now      #
+awk '{getline f < "/sys/class/power_supply/BAT0/energy_full";<\n>      getline n < "/sys/class/power_supply/BAT0/energy_now";<\n>      getline p < "/sys/class/power_supply/BAT0/power_now";<\n>      pct = n/f*100;<\n>      time = n/p;<\n>      printf "Charge: %.1f%%\nPower draw: %.2f W\nEst. remaining: %.2f hours\n", pct, p/1e6, time;<\n>}'<\n>
+clear
+awk '{getline f < "/sys/class/power_supply/BAT0/energy_full";<\n>      getline n < "/sys/class/power_supply/BAT0/energy_now";<\n>      getline p < "/sys/class/power_supply/BAT0/power_now";<\n>      pct = n/f*100;<\n>      time = n/p;<\n>      printf "Charge: %.1f%%\nPower draw: %.2f W\nEst. remaining: %.2f hours\n", pct, p/1e6, time;<\n>}'<\n>
+clear
+awk '{getline f < "/sys/class/power_supply/BAT0/energy_full";<\n>      getline n < "/sys/class/power_supply/BAT0/energy_now";<\n>      getline p < "/sys/class/power_supply/BAT0/power_now";<\n>      pct = n/f*100;<\n>      time = n/p;<\n>      printf "Charge: %.1f%%\nPower draw: %.2f W\nEst. remaining: %.2f hours\n", pct, p/1e6, time;<\n>}'<\n>
+clear
+bash
+clear
+cd .config/kitty
+awk '{<\n>  getline f < "/sys/class/power_supply/BAT0/energy_full";<\n>  getline n < "/sys/class/power_supply/BAT0/energy_now";<\n>  getline p < "/sys/class/power_supply/BAT0/power_now";<\n>  pct = n/f*100;<\n>  time_now = n/p;<\n>  time_full = f/p;<\n>  printf "Charge: %.1f%%\nPower draw: %.2f W\nEst. remaining: %.2f hours\nFull-charge runtime: %.2f hours\n",<\n>         pct, p/1e6, time_now, time_full;<\n>}'<\n>
+clear
+cd configs/
+cd .config/
+touch code
+nvim code

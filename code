@@ -1,0 +1,11 @@
+awk '{
+  getline f < "/sys/class/power_supply/BAT0/energy_full";
+  getline n < "/sys/class/power_supply/BAT0/energy_now";
+  getline p < "/sys/class/power_supply/BAT0/power_now";
+  pct = n/f*100;
+  time_now = n/p;
+  time_full = f/p;
+  printf "Charge: %.1f%%\nPower draw: %.2f W\nEst. remaining: %.2f hours\nFull-charge runtime: %.2f hours\n",
+         pct, p/1e6, time_now, time_full;
+}'
+
